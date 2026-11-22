@@ -48,3 +48,6 @@ other = 'Page not found'
 other = 'This page does not exist, or the article address has changed.'
 [returnHome]
 other = 'Return home'
+
+[allArticles]
+other = 'All articles'

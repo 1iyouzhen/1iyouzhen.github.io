@@ -19,10 +19,10 @@
 {{- if (or (ne .Kind `page` ) (eq .Layout `archives`) (eq .Layout `search`)) }}
 <body class="list" id="top">
 {{- else }}
-<body id="top">
+<body{{ if eq .Section "posts" }} class="reader-page"{{ end }} id="top">
 {{- end }}
     {{ partialCached "header.html" . .Page .Language.Lang -}}
-    <main class="main">
+    <main class="main{{ if and (eq .Kind "page") (eq .Section "posts") }} reader-main{{ end }}">
         {{- block "main" . }}{{ end }}
     </main>
     {{ partialCached "footer.html" . .Layout .Kind (.Param "hideFooter") (.Param "ShowCodeCopyButtons") .Language.Lang -}}

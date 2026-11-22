@@ -1,0 +1,11 @@
+{{- if and (.Param "ShowToc") (strings.Contains .TableOfContents "href=") -}}
+<aside class="reader-toc" data-reader-toc aria-label="{{ i18n "toc" }}">
+  <details open>
+    <summary>
+      <span>{{ i18n "toc" }}</span>
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m6 9 6 6 6-6"></path></svg>
+    </summary>
+    <div class="reader-toc-list">{{ .TableOfContents }}</div>
+  </details>
+</aside>
+{{- end -}}

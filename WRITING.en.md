@@ -111,3 +111,11 @@ The site name is Notes, matching your earlier repository title change. The actua
 The obsolete docs snapshot has been removed from the tracked repository. Edit Markdown under content/, not generated HTML.
 
 Automatic deployment now verifies exact rendered content, including titles, text, navigation, links, both search indexes, and both RSS feeds. A matching commit label alone is no longer sufficient for a successful content check. English and Chinese Markdown translations remain independent editable source documents.
+
+## Article reading layout
+
+Article pages use a centered reading column. Wide screens show a sticky contents outline on the left; phones and tablets show a collapsible outline. The current section is highlighted as you read, and selecting a heading jumps to that section. Both language editions support the same layout and dark theme.
+
+The outline is generated from level-two (##) and level-three (###) headings. Existing Markdown needs no changes. Pages without eligible headings do not show an empty outline. Add ShowToc: false to an article’s front matter to disable the outline for that page.
+
+Use the existing Markdown syntax for images, mathematics, code, and tables. Wide tables and long code lines scroll within their own regions, keeping mobile pages within the screen width.

@@ -62,16 +62,15 @@
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
+            if (this.closest('[data-reader-toc]')) return;
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
             const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
-            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                target.scrollIntoView({
-                    behavior: "smooth"
-                });
-            } else {
-                target.scrollIntoView();
-            }
+            if (!target) return;
+            window.scrollTo({
+                top: Math.max(0, target.getBoundingClientRect().top + window.scrollY - 24),
+                behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? "instant" : "smooth"
+            });
             // Move keyboard focus to the target like native anchor navigation,
             // so the next Tab continues from there instead of from this link
             if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
