@@ -32,12 +32,12 @@ const assert = require('assert/strict');
  assert.ok(await page.locator('.toc').count());
  assert.ok(await page.locator('.post-content').innerText());
  await page.screenshot({path:path.resolve('.tools/article.png'),fullPage:true});
- for(const route of ['/archives/','/tags/','/projects/','/about/']) {
+ for(const route of ['/archives/','/tags/','/faq/','/about/']) {
   const response=await page.goto(base+route,{waitUntil:'networkidle'}); assert.equal(response.status(),200);
   assert.ok(await page.locator('h1').innerText());
  }
  await page.setViewportSize({width:390,height:844});
- for(const route of ['/','/posts/hello-world/','/projects/','/search/']) {
+ for(const route of ['/','/posts/hello-world/','/faq/','/search/']) {
   await page.goto(base+route,{waitUntil:'networkidle'});
   const overflow=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
   assert.ok(overflow.width<=overflow.viewport+1,route+' overflows: '+JSON.stringify(overflow));

@@ -92,7 +92,6 @@ Publish source edits by committing and pushing to main, or use ./scripts/publish
 - hugo.toml: default language, translated menus, descriptions, and home headings.
 - i18n/en.toml and i18n/zh.toml: interface controls and messages.
 - content/about.en.md and content/about.zh.md: about pages.
-- content/projects.en.md and content/projects.zh.md: project pages.
 - .github/workflows/publish.yml: automatic publishing.
 
 README.md describes the GitHub repository; it is not a website page. Do not edit generated HTML in public/ or the old docs/ snapshot. Search, archives, tags, and RSS are independent for each language.

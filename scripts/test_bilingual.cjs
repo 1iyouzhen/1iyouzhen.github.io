@@ -5,7 +5,7 @@ const assert=require('node:assert/strict');
  const page=await browser.newPage({viewport:{width:1440,height:1000}});
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const base=process.env.BLOG_URL || 'http://127.0.0.1:8878';
- const pairs=[['/zh/','/'],['/zh/about/','/about/'],['/zh/projects/','/projects/'],['/zh/archives/','/archives/'],['/zh/search/','/search/'],['/zh/tags/','/tags/'],['/zh/posts/hello-world/','/posts/hello-world/'],['/zh/posts/my-first-post/','/posts/my-first-post/'],['/zh/posts/learning-map/','/posts/learning-map/']];
+ const pairs=[['/zh/','/'],['/zh/about/','/about/'],['/zh/archives/','/archives/'],['/zh/search/','/search/'],['/zh/tags/','/tags/'],['/zh/posts/hello-world/','/posts/hello-world/'],['/zh/posts/my-first-post/','/posts/my-first-post/'],['/zh/posts/learning-map/','/posts/learning-map/']];
  await page.goto(base+'/',{waitUntil:'networkidle'});
  assert.equal(await page.locator('html').getAttribute('lang'),'en-US');
  assert.equal(await page.locator('#language-toggle').innerText(),'English');

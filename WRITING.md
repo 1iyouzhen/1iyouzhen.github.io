@@ -108,7 +108,6 @@ README.md 是仓库介绍，不会直接变成网站内容。不要手动编辑 
 - hugo.toml：默认语言、两种语言的菜单、首页和描述。
 - i18n/en.toml 与 i18n/zh.toml：界面提示和按钮翻译。
 - content/about.en.md 与 content/about.zh.md：关于页。
-- content/projects.en.md 与 content/projects.zh.md：项目页。
 - assets/css/extended/custom.css：个性化样式。
 - .github/workflows/publish.yml：自动发布。
 - WRITING.en.md：英文写作说明。

@@ -6,7 +6,7 @@ PAGE = '<html lang="en-US"><head><title>Notes</title><meta name="blog-revision" 
 
 class ContentFingerprintTests(unittest.TestCase):
     def test_changed_visible_content_is_detected(self):
-        for before, after in [('Original content', 'Updated content'), ('<title>Notes', '<title>New Notes'), ('/about/', '/projects/'), ('en-US', 'zh-CN')]:
+        for before, after in [('Original content', 'Updated content'), ('<title>Notes', '<title>New Notes'), ('/about/', '/faq/'), ('en-US', 'zh-CN')]:
             with self.subTest(change=before):
                 self.assertNotEqual(inspect(PAGE).digest, inspect(PAGE.replace(before, after)).digest)
 
