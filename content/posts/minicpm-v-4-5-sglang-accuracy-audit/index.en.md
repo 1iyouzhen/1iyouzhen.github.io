@@ -4,7 +4,7 @@ date: 2026-12-09T08:51:00+08:00
 slug: minicpm-v-4-5-sglang-accuracy-audit
 description: "Tracing a MiniCPM-V 4.5 accuracy regression to misplaced Resampler positional embeddings and a broken thinking-mode prompt in SGLang."
 summary: "Layer-by-layer comparisons and ablation experiments identify two independent SGLang bugs. Fixing both restores MiniCPM-V 4.5 benchmark accuracy and cuts mean MMMU latency from 7,381 ms to 1,553 ms."
-tags: [MiniCPM-V, SGLang, LLM, Multimodal Inference, OCR, Debugging]
+tags: [AI Infra, SGLang, LLM, Multimodal Inference, OCR, Debugging]
 categories: [Engineering]
 draft: false
 math: false
