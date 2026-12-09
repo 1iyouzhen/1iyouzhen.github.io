@@ -4,7 +4,7 @@ date: 2026-12-09T08:51:00+08:00
 slug: minicpm-v-4-5-sglang-accuracy-audit
 description: "MiniCPM-V 4.5 在 SGLang 上的精度排查与修复实录：定位 Resampler 位置编码错误与思考模式模板兼容问题。"
 summary: "通过逐层数值对齐和消融实验，定位并修复 SGLang 中两个独立问题，恢复 MiniCPM-V 4.5 的评测表现，并将 MMMU 平均延迟从 7,381 ms 降至 1,553 ms。"
-tags: [MiniCPM-V, SGLang, LLM, 多模态推理, OCR, 精度排查]
+tags: [AI Infra, SGLang, LLM, 多模态推理, OCR, 精度排查]
 categories: [工程实践]
 draft: false
 math: false
