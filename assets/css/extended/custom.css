@@ -3,13 +3,15 @@
   --secondary: #626d80; --tertiary: #e2e7f0; --content: #344058;
   --border: #dce2ec; --accent: #3156a4; --code-bg: #edf0f7;
   --main-width: 780px; --nav-width: 1120px; --radius: 10px;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans', sans-serif;
 }
 .dark, :root[data-theme='dark'] {
   --theme: #171c26; --entry: #202735; --primary: #e2e8f3;
   --secondary: #a4afc1; --tertiary: #313c50; --content: #cbd4e3;
   --border: #344056; --accent: #98b6f6; --code-bg: #252e3d;
 }
-body {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; letter-spacing: .012em;}
+body {font-family: var(--font-sans); letter-spacing: normal; font-variant-numeric: lining-nums proportional-nums; font-synthesis: style;}
+b, strong {font-weight: 600;}
 .header-nav {min-height: 84px; align-items: center;}
 .logo a {font-family: Georgia, 'Times New Roman', serif; font-weight: 700; letter-spacing: -.8px; font-size: 25px;}
 #menu {gap: 24px;}
@@ -27,11 +29,11 @@ body {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
 .home-about:hover {color: var(--accent);}
 .post-entry {padding: 27px 30px 24px; margin-bottom: 22px; border: 1px solid var(--border); transition: border-color .18s ease, transform .18s ease;}
 .post-entry:hover {border-color: var(--accent); transform: translateY(-2px);}
-.entry-header h2 {font-size: 23px; line-height: 1.5; letter-spacing: -.3px;}
+.entry-header h2 {font-size: 23px; font-weight: 600; line-height: 1.5; letter-spacing: -.3px;}
 .entry-content {font-size: 15px; line-height: 1.85; margin: 13px 0; -webkit-line-clamp: 3;}
 .entry-footer {font-size: 12px; color: var(--secondary);}
 .post-header {margin-top: 30px;}
-.post-title {font-family: Georgia, 'Songti SC', SimSun, serif; font-size: clamp(29px, 5vw, 40px); line-height: 1.5;}
+.post-title {font-family: var(--font-sans); font-size: clamp(29px, 5vw, 40px); font-weight: 600; line-height: 1.5;}
 .post-description {font-size: 16px; line-height: 1.8; color: var(--secondary);}
 .post-content {font-size: 17px; line-height: 1.95;}
 .post-content h2 {font-size: 26px; margin-top: 42px; padding-top: 8px;}
@@ -40,7 +42,7 @@ body {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
 .post-content code {font-family: 'SFMono-Regular', Consolas, monospace; font-size: .85em;}
 .post-content pre {border: 1px solid var(--border);}
 .post-content blockquote {border-inline-start: 3px solid var(--accent); color: var(--secondary);}
-.post-content table {font-size: 15px; line-height: 1.7;}
+.post-content table {font-size: 15px; line-height: 1.7; font-variant-numeric: lining-nums tabular-nums;}
 .post-content th {background: var(--code-bg);}
 .toc {background: var(--entry); border: 1px solid var(--border); padding: 18px 22px;}
 .toc a {font-size: 14px; line-height: 1.9;}
@@ -69,7 +71,7 @@ body {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
 
 
 .logo-switches {display: flex; align-items: center; gap: 12px;}
-.language-switcher {position: relative; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; line-height: 1.4;}
+.language-switcher {position: relative; font-family: var(--font-sans); line-height: 1.4;}
 .language-toggle {display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 36px; padding: 5px 10px; font: inherit; font-size: 12px; color: var(--primary); background: var(--entry); border: 1px solid var(--border); border-radius: 7px; cursor: pointer;}
 .language-toggle:hover {border-color: var(--accent);}
 .language-chevron {transition: transform .15s ease;}
